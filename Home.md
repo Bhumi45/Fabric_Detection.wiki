@@ -6,7 +6,7 @@ Welcome to the **Fabric Detection Project**! This project aims to develop a mach
 ## How to Explore This Wiki
 
 This Wiki is structured to guide you through different aspects of the project. Below are the key sections:
-- **[How this project was done?](./how-project)**: Understand the various steps followed in the project
+- **[Project Workflow](./how-project)**: Understand the various steps followed in the project
 - **[Challenges in the project](./challenges)**: The various challenges we encountered and how we solved them in our project.
 - **[Understanding the Project Structure](./project-structure)**: Understand how the training and deployment pipelines were created and the logic and techniques behind them.
 - **[Literature Review](./Literature-Review)**: Explore the research and scientific papers that laid the foundation for this project. We cover the characteristics of each fabric type and the techniques we’ve explored.
