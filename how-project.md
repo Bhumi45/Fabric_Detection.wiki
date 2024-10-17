@@ -61,6 +61,7 @@ This project was first prototyped in Jupyter Notebooks and Google Colab Notebook
 
 ### 5.1. Split Training Data into Outer Training and Validation Folds
 - Split indices for outer training and validation folds using **GroupKFold**.
+- Grouped K-Fold  ensures that the data is split into K subsets (folds), where all members(images) of the same group stay in the same fold (either training or validation).
 
 ---
 
