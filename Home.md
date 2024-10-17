@@ -9,8 +9,9 @@ This Wiki is structured to guide you through different aspects of the project. B
 - **[Project Workflow](./how-project)**: Understand the various steps followed in the project
 - **[Literature Review](./Literature-Review)**: Explore the research and scientific papers that laid the foundation for this project. We cover the characteristics of each fabric type and the techniques we’ve explored.
 - **[Image Augmentation](./image_augmentation)**: Learn about the Image Augmentation Techniques used.
-- **[Feature Extraction & Engineering](./Feature-Engineering)**: Understand the methods we used to extract important features from fabric images, including Canny edge detection and Local Binary Patterns (LBP).
--- **[Nested Cross-Validation](./cross-val)** : Learn about the technique of cross-validation used for this problem and the reason behind it.
+- **[Feature Extraction](./Feature-Extraction)**: Understand the methods we used to extract important features from fabric images, including Canny edge detection and Local Binary Patterns (LBP).
+- **[Feature Engineering](./Feauture-Engineering)**: Understand the feature engineering techniques used in our model.
+- **[Nested Cross-Validation](./cross-val)** : Learn about the technique of cross-validation used for this problem and the reason behind it.
 - **[Model Training & Evaluation](./Model-Training-and-Evaluation)**: Dive into the details of the machine learning models we experimented with and the final model evaluation.
 - **[Deployment](./Deployment)**: Follow the process of deploying the model as a web app, including setting up the infrastructure using AWS Elastic Beanstalk.
 
