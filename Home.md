@@ -7,10 +7,7 @@ Welcome to the **Fabric Detection Project**! This project aims to develop a mach
 
 This Wiki is structured to guide you through different aspects of the project. Below are the key sections:
 - **[Project Workflow](./how-project)**: Understand the various steps followed in the project
-- **[Challenges in the project](./challenges)**: The various challenges we encountered and how we solved them in our project.
-- **[Understanding the Project Structure](./project-structure)**: Understand how the training and deployment pipelines were created and the logic and techniques behind them.
 - **[Literature Review](./Literature-Review)**: Explore the research and scientific papers that laid the foundation for this project. We cover the characteristics of each fabric type and the techniques we’ve explored.
-- **[Data Collection](./Data-Collection)**: Learn about the datasets used for training the model.
 - **[Image Augmentation](./image_augmentation)**: Learn about the Image Augmentation Techniques used.
 - **[Feature Extraction & Engineering](./Feature-Engineering)**: Understand the methods we used to extract important features from fabric images, including Canny edge detection and Local Binary Patterns (LBP).
 -- **[Nested Cross-Validation](./cross-val)** : Learn about the technique of cross-validation used for this problem and the reason behind it.
