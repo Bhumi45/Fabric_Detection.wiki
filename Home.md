@@ -11,7 +11,7 @@ This Wiki is structured to guide you through different aspects of the project. B
 - **[Image Augmentation](./Image-Augmentation)**: Learn about the Image Augmentation Techniques used.
 - **[Feature Extraction](./Feature-Extraction)**: Understand the methods we used to extract important features from fabric images, including Canny edge detection and Local Binary Patterns (LBP).
 - **[Feature Engineering](./Feauture-Engineering)**: Understand the feature engineering techniques used in our model.
-- **[Nested Cross-Validation](./cross-val)** : Learn about the technique of cross-validation used for this problem and the reason behind it.
+- **[Nested Cross-Validation](./Nested-Cross-Validation)** : Learn about the technique of cross-validation used for this problem and the reason behind it.
 - **[Deployment](./Deployment)**: Follow the process of deploying the model as a web app, including setting up the infrastructure using AWS Elastic Beanstalk.
 
 ## Key Features of This Project
