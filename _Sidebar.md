@@ -14,4 +14,6 @@
 
 ## [Nested Cross Validation](https://github.com/Parthsarthi-lab/Fabric_Detection/wiki/Nested-Cross-Validation)
 
+## [Understand Model Results](https://github.com/Parthsarthi-lab/Fabric_Detection/wiki/Model-Results)
+
 ## [Deployment](https://github.com/Parthsarthi-lab/Fabric_Detection/wiki/Deployment)
