@@ -15,15 +15,7 @@ Before deploying the web app, ensure that the project is organized and ready for
 
 ### 2. Setting Up AWS Services
 
-
-
-#### A. Create an S3 Bucket
-Amazon S3 (Simple Storage Service) will be used to store the model artifacts (like the trained model) and related files.
-1. Log in to your AWS Management Console.
-2. Navigate to the **S3** service and create a new bucket (e.g., `fabric_detection_model`).
-3. Upload your model artifacts and any other necessary files to this bucket.
-
-#### B. Setting Up AWS Elastic Beanstalk
+#### A. Setting Up AWS Elastic Beanstalk
 AWS Elastic Beanstalk will host the web app. Here's how to configure and deploy your app:
 1. Log in to the AWS Management Console.
 2. Navigate to **Elastic Beanstalk**.
@@ -64,6 +56,30 @@ AWS Elastic Beanstalk will host the web app. Here's how to configure and deploy 
 
 10. Keep the rest of configurations in the next page as default and Launch the environment.
 
+#### B. Create an S3 Bucket
+Amazon S3 (Simple Storage Service) will be used to store the model artifacts (like the trained model) and related files.
+1. Train the final model on the entire training data using the Training pipeline. The model will be saved in `artifacst/model_trainer/final_model.joblib` and the feature engineering pipeline will be saved at `artifacts/feature_engineering/pipeline.joblib`
+2. Create an Amazon S3 bucket using the default configurations and upload these artifacts into the S3 bucket.
+
+#### C. Create an AWS CodePipeline:
+
+1. "Create Options": Select **Build Custom Pipeline**
+2. Enter a pipeline name
+3. Create a new service role
+4. "Source Provider": **GitHub (Version 1)**
+5. Connect to your GitHub repository
+6. "Build Providers": **Other Build Providers**
+7. Select **AWS CodePipeline**
+8. Create a new Project
+    - Give a Project name
+    - Select "Source Provider" as **GitHub**
+    - "Repository" : Select **Repository in my GitHub Account**
+    - Under "Buildspec", choose "Build specifications" as **Use a buildspec file**
+    - Keep everything else to the default configurations.
+9. "Deploy Provider": **AWS ElasticBeanstalk**
+    - Choose your ElasticBeanstalk ""application" & "environment" for this project
+10. Launch the CodePipeline
+
 ### 3. Preparing Code for Deployment
 
 #### A. Flask App Setup
@@ -73,15 +89,28 @@ Make sure your Flask web app is configured to serve the model for predictions:
    - **Templates Directory**: If you have HTML pages, include them in the `templates/` folder.
    - **Static Files**: Place any static files (CSS, JS) in the `static/` folder.
 
-#### B. Docker (Optional)
-If using Docker, make sure to:
-- Include a `Dockerfile` for containerization of your app.
-- Define necessary `EXPOSE` commands and environment variables in your Docker configuration.
+#### B. Elastic Beanstalk Configuration
+Add an `.ebextensions/` directory to your project. 
 
-#### C. Elastic Beanstalk Configuration
-Add an `.ebextensions/` directory to your project. This contains configuration files (e.g., `python.config`) to customize the environment.
-Example:
+1. Create a  configuration file `python.config`. This file can include various options like installing additional packages, setting environment variables, configuring Python versions, and adjusting other platform settings. Now write the following code:
+
 ```yaml
 option_settings:
-  aws:elasticbeanstalk:container:python:
-    WSGIPath: application:app
+  "aws:elasticbeanstalk:container:python":
+    WSGIPath: deployment.app:app   # Our app.py is located inside deployment/app.py
+
+# If your app.py is in the root project directory write `WSGIPath: application:app`. 
+# If this does not work write `WSGIPath: application:application` and change the name of your app.py to application.py
+```
+
+2. Create a file `00_packages.config`. The `00_packages.config` file is a configuration file in the .ebextensions directory used in AWS Elastic Beanstalk environments to specify system-level packages and dependencies that need to be installed on the instances running your application. 
+Now write the following code:
+
+```yaml
+packages:
+  yum:
+    mesa-libGL: []
+    mesa-libGL-devel: []
+    mesa-libGLU: []
+    libjpeg-turbo: []
+```
