@@ -6,7 +6,7 @@ Welcome to the **Fabric Detection Project**! This project aims to develop a mach
 ## How to Explore This Wiki
 
 This Wiki is structured to guide you through different aspects of the project. Below are the key sections:
-- **[Project Workflow](./Project Prototype Workflow)**: Understand the various steps followed in the project
+- **[Project Workflow](./Project-Prototype-Workflow)**: Understand the various steps followed in the project
 - **[Literature Review](./Literature-Review)**: Explore the research and scientific papers that laid the foundation for this project. We cover the characteristics of each fabric type and the techniques we’ve explored.
 - **[Image Augmentation](./image_augmentation)**: Learn about the Image Augmentation Techniques used.
 - **[Feature Extraction](./Feature-Extraction)**: Understand the methods we used to extract important features from fabric images, including Canny edge detection and Local Binary Patterns (LBP).
