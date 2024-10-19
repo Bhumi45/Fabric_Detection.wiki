@@ -3,7 +3,10 @@
 
 ## Deployment Guide: Model Deployment as a Web App
 
-This page explains how to deploy the fabric detection model as a web application using AWS Elastic Beanstalk and S3. Follow these steps to set up the infrastructure and successfully deploy the model.
+This page explains how to deploy the fabric detection model as a web application using AWS Elastic Beanstalk, CodePipeline and S3.
+This deployment process to AWS cloud may include charges of $5 - $6 .  
+**If you want to just run the Flask web application for prediction on your local server then refer to our [Deployment Branch](https://github.com/Parthsarthi-lab/Fabric_Detection/tree/deployment_pipeline).** 
+
 
 ### 1. Project Preparation
 
