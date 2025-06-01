@@ -42,3 +42,6 @@ From the provided classification report, we can draw several insights regarding 
 ### Imbalance Observation:
 - The model is slightly better at identifying **denim** than **corduroy**, as indicated by the higher recall for denim (0.98 vs. 0.77 for corduroy). This suggests that the model is more cautious when predicting corduroy, leading to higher precision but lower recall for this class.
 
+
+
+

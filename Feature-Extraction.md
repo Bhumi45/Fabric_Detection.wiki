@@ -87,3 +87,9 @@ The following is the theoretical rationale behind our application of these techn
 - **Gabor Filters**: Highly effective for detecting textures with specific orientations and frequencies. Ideal for fabrics with regular, directional patterns like corduroy ridges, denim's diagonal twill, and patterned wool weaves. Gabor filters may be less effective on highly irregular textures lacking consistent frequency patterns, such as the slubs in linen.
 
 - **Canny Edge Detection**: Most effective for highlighting sharp boundaries and prominent structural patterns in fabrics with well-defined edges, such as the ridges in corduroy. Less effective for fabrics with smooth or fuzzy textures where sharp intensity gradients are absent, like cotton and wool. It remains useful for detecting structural elements like folds, seams, or significant discontinuities across various fabrics.
+
+
+
+
+
+

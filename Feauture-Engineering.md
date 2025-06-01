@@ -24,3 +24,8 @@ There are two reasons behind using Standardization:
 - SVM works by finding a hyperplane that best separates the classes of data. The distances between data points and the hyperplane are critical in determining the support vectors. If features have different scales, those with larger magnitudes will disproportionately influence the distance calculation, potentially distorting the decision boundary.
 - Standardizing the data ensures that each feature contributes equally to the model, regardless of its original scale. This leads to more consistent and reliable results, where the SVM focuses on the structure and relationships between features, rather than their raw magnitudes.
 
+
+
+
+
+
