@@ -32,3 +32,5 @@ If you’re new to the project, we recommend the following steps:
 1. **Understand the Literature**: Read through the [Literature Review](./Literature-Review) to familiarize yourself with existing research on fabric detection.
 2. **Explore the Code**: Visit the repository to check out the modular codebase and experiment with the model on your own.
 3. **Try the Web App**: If you're interested in using the model, check out the [Deployment](./Deployment) section to understand how it is set up as a web application.
+
+
