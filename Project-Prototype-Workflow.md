@@ -9,7 +9,7 @@ This project was first prototyped in Jupyter Notebooks and Google Colab Notebook
 
 ### 1.1. Collect and Label Data
 - **Fabric Images**:
-  - Classes: cotton, corduroy, denim, linen and wool. (_Initially we had kept these categories_)
+  - Classes: corduroy and denim. 
 - **Data Augmentation**:
   - Apply augmentation techniques (e.g., rotations, flips).
   - Important: Keep track of original images and their augmented versions to assign group labels.
