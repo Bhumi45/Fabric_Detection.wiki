@@ -1,38 +1,6 @@
 # Literature Review 
 
 Various articles and research papers were reviewed to gain knowledge about visual textures and properties of various fabric types. These helped to decide the project workflow and some of the feautre extraction techniques.
-
-## Cotton
-
-Our literature review helped uncover the following insights about cotton fabric:
-
-1. General Characterisitics of Cotton:
--	Softness: Cotton fibers are naturally soft. While this isn't a purely visual identifier, it can be a clue. Softness in fabrics often implies that the fibers can be easily deformed, suggesting loose interactions between polymer chains at the molecular level.
-- Matte Luster: While cotton fibers naturally have a high luster, untreated cotton fabrics often exhibit a matte or slightly off-white appearance. This can help distinguish them from more lustrous fabrics like silk or satin. However, it's important to note that treatments like mercerization can significantly enhance the luster of cotton, giving it a sheen.
-- Wrinkling: Cotton is known for its tendency to wrinkle easily, especially compared to synthetic fabrics like polyester. Observing how easily a fabric wrinkles can be a visual clue.
-- Pilling: Over time, cotton fabrics are prone to pilling, where small balls of fiber form on the surface due to friction. This pilling can dull the luster of the fabric and make it appear slightly fuzzy.
-
-2. Common Weave Patterns
-- Plain Weave: A simple, criss-cross pattern that creates a smooth surface, often seen in fabrics like broadcloth, muslin, and calico.
-- Twill Weave: A diagonal pattern that is durable and drapes well, commonly used for denim and chino.
-- Sateen Weave: This weave creates a smooth and lustrous surface, often used for bed sheets and luxurious garments.
-- Other Weaves: The sources describe many other weaves like basketweave, herringbone, houndstooth, and jacquard, each with distinct visual characteristics.
-
-**References**
-
-15.04.01: Molecular Structures and Chemical Forces in Textiles. (n.d.).<br>
-<t>    Teachersinstitute.yale.edu. 
-<t>    https://teachersinstitute.yale.edu/curriculum/units/2015/4/15.04.01/4
-
-Types of Cotton Fabric - Comprehensive Guide. (2023, September).<br> 
-Justtosew.org. https://justtosew.org/types-of-cotton-fabric
-
-‌Wikipedia Contributors. (2019, February 9). Cotton. Wikipedia;<br> 
-Wikimedia Foundation. https://en.wikipedia.org/wiki/Cotton
-
-‌Sewport. (2019, June 12). What is Cotton Fabric: Properties, How its Made and Where. Sewport;<br> 
-Sewport. https://sewport.com/fabrics-directory/cotton-fabric
-
 ‌
 ## Corduroy
 
