@@ -8,19 +8,7 @@ Based on the key visual identifiers of each fabric we decided to use the followi
 
 These techniques were tested in jupyter notebooks and the results visualised to understand features extracted from the images using these techniques. You can check our `laptop_notebooks_branch` and refer to these jupyter notebooks.
 
-The following is the theoretical rationale behind our application of these techniques:
-
-## 1. Cotton
-
-**Key Characteristics**: Softness, smooth texture, commonly a plain weave, tends to be matte.
-
-### Significance of Techniques:
-
-- **Local Binary Patterns (LBP)**: Cotton's smooth and uniform texture lacks significant local intensity variations. Therefore, LBP may not be very effective in capturing distinctive features for cotton. The minimal texture variance means LBP might not provide sufficient discriminative information to distinguish cotton from other smooth fabrics.
-
-- **Gabor Filters**: These filters can be useful in detecting subtle patterns or weaves in cotton fabrics, especially those with more intricate weaves like sateen. Gabor filters capture fine textures at various orientations and scales, aiding in identifying subtle textural differences that are not apparent with other methods.
-
-- **Canny Edge Detection**: Cotton generally lacks sharp edges due to its smooth texture. Canny edge detection may not be effective in highlighting texture features but can be useful for detecting structural elements such as folds, seams, or defects in the fabric.
+The following is the theoretical rationale behind our application of these techniques.
 
 ---
 
@@ -49,34 +37,6 @@ The following is the theoretical rationale behind our application of these techn
 - **Gabor Filters**: Excellent for detecting denim's diagonal twill patterns due to their sensitivity to specific orientations and frequencies. Gabor filters can effectively capture the diagonal textures, aiding in distinguishing different twill variations like right-hand or left-hand twill in denim fabrics.
 
 - **Canny Edge Detection**: Denim's diagonal twill weave does not produce sharp edges but rather gradual intensity changes. Therefore, Canny edge detection may not be as effective in highlighting the weave patterns since it relies on detecting significant intensity gradients.
-
----
-
-## 4. Linen
-
-**Key Characteristics**: Slubby texture due to natural irregularities in the yarn, slight luster, and a coarse feel.
-
-### Significance of Techniques:
-
-- **Local Binary Patterns (LBP)**: Effective in capturing the uneven texture and slubs unique to linen. LBP detects local variations in intensity caused by the irregularities, helping to characterize linen's distinctive appearance.
-
-- **Gabor Filters**: May be less effective for linen because the irregular slubs disrupt the regular frequency patterns that Gabor filters are designed to detect. Linen's highly irregular texture does not align well with the periodic assumptions of Gabor filters.
-
-- **Canny Edge Detection**: Linen's texture lacks prominent sharp edges, so Canny edge detection may not be very effective in capturing its texture. However, it can still detect structural elements like folds or significant texture discontinuities within the fabric.
-
----
-
-## 5. Wool
-
-**Key Characteristics**: Crimped fibers providing a fuzzy, insulating texture. Variations include tweed, flannel, and worsted wool, ranging from smooth to coarse textures.
-
-### Significance of Techniques:
-
-- **Local Binary Patterns (LBP)**: Highly effective for capturing wool's fuzzy surface texture, especially in coarse wool fabrics like tweed or boiled wool. LBP excels at detecting micro-texture variations caused by the crimped fibers, making it suitable for analyzing wool's surface characteristics.
-
-- **Gabor Filters**: Useful for detecting distinctive patterns in wool fabrics, such as the diagonal or zigzag patterns in tweed or herringbone weaves. Gabor filters can capture the orientation and frequency of these patterns, aiding in distinguishing between different types of wool fabrics.
-
-- **Canny Edge Detection**: Due to wool's soft and fuzzy nature, edges may not be sharply defined. In patterned wool fabrics, Canny edge detection can help identify significant structural lines, though the edges may appear less distinct compared to rigid fabrics like denim or corduroy.
 
 ---
 
